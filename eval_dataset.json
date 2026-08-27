@@ -1,0 +1,14 @@
+[
+  {
+    "id": 1,
+    "query": "What is the default port for the telemetry metric endpoint?",
+    "context": "The telemetry daemon binds to port 9090 by default for Prometheus metrics scraping. TLS can be enabled via flag --enable-tls.",
+    "ground_truth": "Port 9090"
+  },
+  {
+    "id": 2,
+    "query": "How do you set maximum memory pool size in config.yaml?",
+    "context": "Under the server block in config.yaml, assign memory_pool_limit in megabytes, e.g., memory_pool_limit: 4096.",
+    "ground_truth": "memory_pool_limit in megabytes under server block"
+  }
+]
